@@ -348,4 +348,4 @@ class MTB_PostshotExport:
             raise RuntimeError(f"Export failed: {str(e)}")
 
 
-__nodes__ = [MTB_PostshotExport, MTB_PostshotTrain]
+__nodes__ = []
